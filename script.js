@@ -1,0 +1,1 @@
+console.log("Hello, DevOps Day 1!");
